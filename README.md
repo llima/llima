@@ -44,7 +44,10 @@ Previously:
 ## 📊 Activity
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics for Luiz Lima" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./activity-dark.svg" />
+    <img src="./activity-light.svg" alt="Luiz Lima's activity in the last 12 months: commits per week, commit times and languages" />
+  </picture>
 </p>
 
 ## 📫 Contact
