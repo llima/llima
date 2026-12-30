@@ -1,54 +1,52 @@
-# 👋 Hi, I'm Luiz Lima
+# Hi, I'm Luiz Lima 👋
 
-🚀 **Founder & Tech Innovation Leader at Nexgs | Solutions Architect | Software Engineer**
+**Solutions Architect, software engineer and founder of [Nexgs](https://nexgs.com.br).** I'm building [Craftar](https://craftar.dev), an open source CLI that keeps AI coding setups in sync across tools and workspaces.
 
-With 22+ years of experience, I specialize in digital transformation, cloud architecture, and building high-performance applications. I've led technical teams and driven innovation at major companies in fintech, aviation, and energy sectors.
+## 🔨 Craftar
 
-### 💼 What I do
-- Cloud Architecture & Migration (AWS, Azure)
-- Software Architecture & Development
-- Technical Leadership & Agile Teams
-- Digital Transformation & Process Optimization
+Every AI coding tool wants its own rules, agents, commands, skills and MCP servers, and every workspace ends up with its own copy. With Craftar you write them once, in a central repository called the Forge, and generate the files each tool expects.
 
-### 🏢 Nexgs
+It supports Claude Code, Kiro, Cursor, GitHub Copilot, Codex, Antigravity, opencode and `AGENTS.md`.
 
-Founder of [Nexgs](https://nexgs.com.br), a consultancy specialized in digital transformation through:
+```bash
+npx craftar --help
+```
 
-- 🛠️ Custom Software Development
-- 👥 IT Outsourcing
-- ☁️ Cloud Migration & Architecture (AWS, Azure)
-- ⚡ Development Process Optimization
+[Website](https://craftar.dev) · [Source code](https://github.com/llima/craftar-cli) · [Releases](https://github.com/llima/craftar-cli/releases)
 
-Delivering high-performance solutions with maximum efficiency.
+### Plugins for Orca
 
-### 🏢 Previous experiences include
-- Cloud Solutions Architecture Leader at Banco Original
-- R&D Leader at XP Inc. (Eleven Financial)
-- Software Architect & Tech Lead at GOL Airlines
-- CTO & Cofounder at Elowin (Gamification social tool)
-- Software Architect at DoMore! Soluções em Produtividade
-- Software Developer at GRUPO SSI Consultoria
+| Project | What it does |
+| --- | --- |
+| [craftar-orca](https://github.com/llima/craftar-orca) | Shows the Forge, its linked workspaces and the file flow in a panel |
+| [craftar-graph](https://github.com/llima/craftar-graph) | Live tree of projects, worktrees, agents and subagents, based on Swarm Graph by purp1le |
+| [craftar-initiatives](https://github.com/llima/craftar-initiatives) | Shows the initiative of the worktree you are on |
+| [craftar-communication](https://github.com/llima/craftar-communication) | Encrypted messages between people whose agents work on the same project |
 
-### Certifications
+## 💼 Background
 
-<a href="https://www.credly.com/badges/9670ab3d-1f38-469d-a674-bdb4f224ef6c/public_url">
-  <img src="https://miro.medium.com/max/600/0*1CAzxuyWO_3vQ8sI.png" alt="Microsoft Certified: Azure Fundamentals" title="Microsoft Certified: Azure Fundamentals" width="130px" /> 
-</a> 
+I have 22+ years of experience in software, including fintech, aviation and energy. At Nexgs, I work on custom software, cloud architecture and migration (AWS and Azure), and development processes.
 
-<a href="https://www.credly.com/badges/23455191-a5e2-4a49-8f98-f8147119e6a1/public_url">
-  <img src="https://images.credly.com/size/220x220/images/92e0618b-8002-4868-9e88-794a33aeb3b5/azure-developer-associate-600x600.png" alt="Microsoft Certified: Azure Developer Associate" title="Microsoft Certified: Azure Developer Associate"width="130px" /> 
-</a> 
+Previously:
 
-<a href="https://www.credly.com/badges/fb069346-f322-4bae-867a-5683d35610b8/public_url">
-  <img src="https://images.credly.com/size/220x220/images/c3ab66f8-5d59-4afa-a6c2-0ba30a1989ca/CERT-Expert-DevOps-Engineer-600x600.png" alt="Microsoft Certified: DevOps Engineer Expert" title="Microsoft Certified: DevOps Engineer Expert" width="130px" /> 
-</a> 
+- **Banco Original:** Cloud Solutions Architecture Leader
+- **XP Inc. (Eleven Financial):** R&D Leader
+- **GOL Airlines:** Software Architect & Tech Lead
+- **Elowin:** CTO & Cofounder
 
-<a href="https://www.credly.com/badges/48eecd86-9640-4cac-a759-18d9c4aa3145/public_url">
-  <img src="https://images.credly.com/size/220x220/images/70eb1e3f-d4de-4377-a062-b20fb29594ea/azure-data-fundamentals-600x600.png" alt="Microsoft Certified: DevOps Engineer Expert" title="Microsoft Certified: Azure Data Fundamentals" width="130px" /> 
-</a> 
+## 🎓 Microsoft certifications
 
-### 📊 Analytics
+- [DevOps Engineer Expert](https://www.credly.com/badges/fb069346-f322-4bae-867a-5683d35610b8/public_url)
+- [Azure Developer Associate](https://www.credly.com/badges/23455191-a5e2-4a49-8f98-f8147119e6a1/public_url)
+- [Azure Data Fundamentals](https://www.credly.com/badges/48eecd86-9640-4cac-a759-18d9c4aa3145/public_url)
+- [Azure Fundamentals](https://www.credly.com/badges/9670ab3d-1f38-469d-a674-bdb4f224ef6c/public_url)
+
+## 📊 Activity
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" />
+  <img src="./github-metrics.svg" alt="GitHub metrics for Luiz Lima" />
 </p>
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/luizsanlima) · [Nexgs](https://nexgs.com.br)
